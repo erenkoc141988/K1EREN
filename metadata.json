@@ -1,0 +1,7 @@
+{
+  "name": "Yeşilbük Köyü Derneği",
+  "description": "Yeşilbük Köyü Derneği üyeleri için sosyal paylaşım, duyuru ve borç takip platformu.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
